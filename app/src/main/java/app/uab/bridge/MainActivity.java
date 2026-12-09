@@ -62,6 +62,7 @@ public class MainActivity extends Activity {
     /** IA oficiales: nombre, dirección de inicio. Claude va primero. */
     static final String[][] CATALOG = {
             {"Claude", "https://claude.ai/"},
+            {"Editor (video)", "https://worker-js.smailleys50.workers.dev/editor"},
             {"ChatGPT", "https://chatgpt.com/"},
             {"Grok", "https://grok.com/"},
             {"DeepSeek", "https://chat.deepseek.com/"},
